@@ -1,21 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  --bg-color: #0f172a;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --accent-color: #60a5fa;
-  --accent-hover: #3b82f6;
-  --card-bg: rgba(30, 41, 59, 0.6);
-  --card-bg-hover: rgba(30, 41, 59, 0.8);
-  --card-border: rgba(255, 255, 255, 0.1);
-  --nav-bg: rgba(15, 23, 42, 0.8);
-  --danger: #ef4444;
-  --danger-hover: #dc2626;
+  --bg-color: #000000;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --accent-color: #ffffff;
+  --accent-hover: #cccccc;
+  --card-bg: #000000;
+  --card-bg-hover: #111111;
+  --card-border: #ffffff;
+  --nav-bg: #000000;
+  --danger: #ffffff;
+  --danger-hover: #cccccc;
   --radius-md: 12px;
   --radius-lg: 16px;
-  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 4px 6px -1px rgba(255, 255, 255, 0.1), 0 2px 4px -1px rgba(255, 255, 255, 0.06);
+  --shadow-md: 0 10px 15px -3px rgba(255, 255, 255, 0.1), 0 4px 6px -2px rgba(255, 255, 255, 0.05);
   --transition: all 0.3s ease;
 }
 
@@ -99,10 +99,7 @@ a {
 }
 
 .nav-brand span {
-  background: linear-gradient(135deg, var(--accent-color), #a78bfa);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #ffffff;
 }
 
 .nav-links {
@@ -214,12 +211,12 @@ a {
 }
 
 .btn-primary {
-  background: var(--accent-color);
-  color: #fff;
+  background: #ffffff;
+  color: #000000;
 }
 
 .btn-primary:hover {
-  background: var(--accent-hover);
+  background: #cccccc;
   transform: translateY(-2px);
 }
 
@@ -230,19 +227,19 @@ a {
 }
 
 .btn-outline:hover {
-  background: rgba(255,255,255,0.05);
-  border-color: rgba(255,255,255,0.2);
+  background: #ffffff;
+  color: #000000;
 }
 
 .btn-danger {
-  background: rgba(239, 68, 68, 0.1);
-  color: var(--danger);
-  border: 1px solid rgba(239, 68, 68, 0.2);
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
 }
 
 .btn-danger:hover {
-  background: rgba(239, 68, 68, 0.2);
-  border-color: rgba(239, 68, 68, 0.3);
+  background: #ffffff;
+  color: #000000;
 }
 
 /* Search Input */
@@ -268,7 +265,7 @@ a {
 .search-input:focus {
   outline: none;
   border-color: var(--accent-color);
-  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
 }
 
 .search-icon {
@@ -288,10 +285,7 @@ a {
 .page-title {
   font-size: 2.5rem;
   margin-bottom: 12px;
-  background: linear-gradient(135deg, #fff, var(--text-secondary));
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #ffffff;
 }
 
 .page-subtitle {
@@ -400,9 +394,9 @@ a {
 
 .error-message {
   padding: 20px;
-  background: rgba(239, 68, 68, 0.1);
-  border: 1px solid rgba(239, 68, 68, 0.2);
-  color: #fca5a5;
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
   border-radius: var(--radius-md);
   text-align: center;
   margin: 20px 0;
