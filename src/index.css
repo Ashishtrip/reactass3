@@ -411,3 +411,48 @@ a {
   align-items: center;
   gap: 16px;
 }
+
+/* Accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 4px;
+}
+
+.book-card:focus-visible {
+  outline-offset: 2px;
+}
+
+/* Favorite Removal Button Overlay */
+.remove-fav-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition);
+  z-index: 10;
+  opacity: 0;
+  transform: translateY(-5px);
+}
+
+.book-card:hover .remove-fav-btn,
+.remove-fav-btn:focus-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.remove-fav-btn:hover {
+  background: #ff4444;
+  border-color: #ff4444;
+}
+
